@@ -1,0 +1,7 @@
+{"title": "Guess the Drink: ___ 마셔요", "questions": [
+  {"ko": "____ 마셔요.", "en": "I drink ____.", "sayEn": "I drink water.", "image": "https://static.pronouncekorean.com/content/quizzes/image/2026-06-08/d194d346-97a6-4dce-ad70-5cdcbf07ec8b.png?v=1", "answer": "물", "options": ["우유", "물", "콜라"]},
+  {"ko": "____ 마셔요.", "en": "I drink ____.", "sayEn": "I drink coffee.", "image": "https://static.pronouncekorean.com/content/quizzes/image/2026-05-17/4a69bab4-2d18-450c-abda-7a2af6592069.png?v=1", "answer": "커피", "options": ["커피", "차", "우유"]},
+  {"ko": "____ 마셔요.", "en": "I drink ____.", "sayEn": "I drink milk.", "image": "https://static.pronouncekorean.com/content/quizzes/image/2026-05-18/28a6e6bf-73e0-418e-974e-ea1eddf6185c.png?v=1", "answer": "우유", "options": ["물", "주스", "우유"]},
+  {"ko": "____ 마셔요.", "en": "I drink ____.", "sayEn": "I drink juice.", "image": "https://static.pronouncekorean.com/content/quizzes/image/2026-05-17/93327f45-fe1d-4535-80a7-f858807b8c97.png?v=1", "answer": "주스", "options": ["콜라", "커피", "주스"]},
+  {"ko": "____ 마셔요.", "en": "I drink ____.", "sayEn": "I drink tea.", "image": "https://static.pronouncekorean.com/content/quizzes/image/2026-10-23/f9cba342-fefe-43c3-8fef-1a215ece1584.png?v=1", "answer": "차", "options": ["커피", "차", "물"]}
+]}
