@@ -1,0 +1,7 @@
+{"title": "Guess the Christmas Word", "questions": [
+  {"ko": "____", "en": "present", "sayEn": "present", "image": "https://static.pronouncekorean.com/content/quizzes/image/2026-10-20/03cc9ab6-ec2b-459d-be1a-916dd626f9fe.png?v=1", "answer": "선물", "options": ["양말", "케이크", "선물"]},
+  {"ko": "____", "en": "Santa", "sayEn": "Santa", "image": "https://raw.githubusercontent.com/youseop/img_assets/master/quiz/10_word_santa.png", "answer": "산타", "options": ["루돌프", "산타", "눈사람"]},
+  {"ko": "____", "en": "stocking", "sayEn": "stocking", "image": "https://raw.githubusercontent.com/youseop/img_assets/master/quiz/11_word_stocking.png", "answer": "양말", "options": ["장갑", "모자", "양말"]},
+  {"ko": "____", "en": "snowman", "sayEn": "snowman", "image": "https://static.pronouncekorean.com/content/quizzes/image/2026-10-12/5f8a50c4-fd84-4383-b013-ec7ec6d07af6.png?v=1", "answer": "눈사람", "options": ["눈사람", "산타", "트리"]},
+  {"ko": "____", "en": "Rudolph", "sayEn": "Rudolph", "image": "https://raw.githubusercontent.com/youseop/img_assets/master/quiz/12_word_rudolph.png", "answer": "루돌프", "options": ["산타", "루돌프", "강아지"]}
+]}
