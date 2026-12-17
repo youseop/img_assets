@@ -1,0 +1,8 @@
+{"title": "Guess the Ride: ___ 타요", "questions": [
+  {"ko": "____ 타요.", "en": "I take ____.", "sayEn": "I take the bus.", "image": "https://static.pronouncekorean.com/content/quizzes/image/2026-09-30/83070308-0a53-4462-950a-97859a58ae59.png?v=1", "answer": "버스", "options": ["버스", "택시", "기차"]},
+  {"ko": "____ 타요.", "en": "I take ____.", "sayEn": "I take the subway.", "image": "https://static.pronouncekorean.com/content/quizzes/image/2026-10-23/a06347fd-5144-40e7-b5ed-1c5e081fd6c7.png?v=1", "answer": "지하철", "options": ["기차", "버스", "지하철"]},
+  {"ko": "____ 타요.", "en": "I take ____.", "sayEn": "I take a taxi.", "image": "https://static.pronouncekorean.com/content/quizzes/image/2026-10-23/a12f44f8-377a-47ad-858c-c75a276b500a.png?v=1", "answer": "택시", "options": ["버스", "택시", "자전거"]},
+  {"ko": "____ 타요.", "en": "I take ____.", "sayEn": "I take the train.", "image": "https://static.pronouncekorean.com/content/quizzes/image/2026-10-08/058a3fca-842e-4241-b052-67997ffc24d4.png?v=1", "answer": "기차", "options": ["지하철", "비행기", "기차"]},
+  {"ko": "____ 타요.", "en": "I take ____.", "sayEn": "I take a plane.", "image": "https://static.pronouncekorean.com/content/quizzes/image/2026-10-10/bd5be92f-da1f-4b41-861c-a224a7213ab0.png?v=1", "answer": "비행기", "options": ["비행기", "배", "기차"]},
+  {"ko": "____ 타요.", "en": "I take ____.", "sayEn": "I ride a bike.", "image": "https://static.pronouncekorean.com/content/quizzes/image/2026-10-18/25d7f9b8-5a0c-408d-baa2-c0d50c262b0c.png?v=1", "answer": "자전거", "options": ["오토바이", "자전거", "택시"]}
+]}
