@@ -1,0 +1,7 @@
+{"title": "Guess the Place: ___에 가요", "questions": [
+  {"ko": "____에 가요.", "en": "I go to ____.", "sayEn": "I go to school.", "image": "https://raw.githubusercontent.com/youseop/img_assets/master/quiz/04_place_school.png", "answer": "학교", "options": ["학교", "병원", "공원"]},
+  {"ko": "____에 가요.", "en": "I go to ____.", "sayEn": "I go to the park.", "image": "https://static.pronouncekorean.com/content/quizzes/image/2026-06-17/747138fc-6b0b-48f9-81a0-fcd8c7d9acc2.png?v=1", "answer": "공원", "options": ["산", "바다", "공원"]},
+  {"ko": "____에 가요.", "en": "I go to ____.", "sayEn": "I go to the beach.", "image": "https://static.pronouncekorean.com/content/quizzes/image/2026-06-15/22065e72-37a7-4e1d-b28a-2a082759c8ed.png?v=1", "answer": "바다", "options": ["공원", "바다", "산"]},
+  {"ko": "____에 가요.", "en": "I go to ____.", "sayEn": "I go to a cafe.", "image": "https://static.pronouncekorean.com/content/quizzes/image/2026-06-08/5dee8804-f1d1-451d-a282-73f4a05f76f6.png?v=1", "answer": "카페", "options": ["마트", "학교", "카페"]},
+  {"ko": "____에 가요.", "en": "I go to ____.", "sayEn": "I go to the hospital.", "image": "https://static.pronouncekorean.com/content/quizzes/image/2026-10-23/12e922d7-768f-428e-a61e-9d8b1674115c.png?v=1", "answer": "병원", "options": ["병원", "학교", "카페"]}
+]}
