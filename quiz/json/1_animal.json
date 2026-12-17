@@ -1,0 +1,7 @@
+{"title": "Guess the Animal", "questions": [
+  {"ko": "____", "en": "puppy", "sayEn": "puppy", "image": "https://static.pronouncekorean.com/content/quizzes/image/2026-10-08/ccb9333d-73f7-481e-8347-6b877612d501.png?v=1", "answer": "강아지", "options": ["강아지", "고양이", "토끼"]},
+  {"ko": "____", "en": "cat", "sayEn": "cat", "image": "https://static.pronouncekorean.com/content/quizzes/image/2026-06-17/4544d9b0-9e68-48a6-a2c2-7a7d600c608a.png?v=1", "answer": "고양이", "options": ["강아지", "호랑이", "고양이"]},
+  {"ko": "____", "en": "rabbit", "sayEn": "rabbit", "image": "https://raw.githubusercontent.com/youseop/img_assets/master/quiz/01_animal_rabbit.png", "answer": "토끼", "options": ["고양이", "토끼", "오리"]},
+  {"ko": "____", "en": "penguin", "sayEn": "penguin", "image": "https://raw.githubusercontent.com/youseop/img_assets/master/quiz/02_animal_penguin.png", "answer": "펭귄", "options": ["오리", "곰", "펭귄"]},
+  {"ko": "____", "en": "giraffe", "sayEn": "giraffe", "image": "https://raw.githubusercontent.com/youseop/img_assets/master/quiz/03_animal_giraffe.png", "answer": "기린", "options": ["기린", "사자", "코끼리"]}
+]}
