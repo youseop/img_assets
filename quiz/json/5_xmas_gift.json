@@ -1,0 +1,8 @@
+{"title": "What Did I Get for Christmas? ___ 받았어요", "questions": [
+  {"ko": "____ 받았어요.", "en": "I got ____.", "sayEn": "I got a teddy bear.", "image": "https://raw.githubusercontent.com/youseop/img_assets/master/quiz/05_gift_doll.png", "answer": "인형", "options": ["인형", "장난감", "책"]},
+  {"ko": "____ 받았어요.", "en": "I got ____.", "sayEn": "I got a toy.", "image": "https://raw.githubusercontent.com/youseop/img_assets/master/quiz/06_gift_toy.png", "answer": "장난감", "options": ["인형", "색연필", "장난감"]},
+  {"ko": "____ 받았어요.", "en": "I got ____.", "sayEn": "I got a scarf.", "image": "https://raw.githubusercontent.com/youseop/img_assets/master/quiz/07_gift_scarf.png", "answer": "목도리", "options": ["장갑", "목도리", "양말"]},
+  {"ko": "____ 받았어요.", "en": "I got ____.", "sayEn": "I got colored pencils.", "image": "https://raw.githubusercontent.com/youseop/img_assets/master/quiz/08_gift_pencils.png", "answer": "색연필", "options": ["책", "장난감", "색연필"]},
+  {"ko": "____ 받았어요.", "en": "I got ____.", "sayEn": "I got a book.", "image": "https://raw.githubusercontent.com/youseop/img_assets/master/quiz/09_gift_book.png", "answer": "책", "options": ["책", "카드", "인형"]},
+  {"ko": "____ 받았어요.", "en": "I got ____.", "sayEn": "I got gloves.", "image": "https://static.pronouncekorean.com/content/quizzes/image/2026-10-18/3492feda-5be5-4549-9917-758909a52147.png?v=1", "answer": "장갑", "options": ["목도리", "장갑", "양말"]}
+]}
